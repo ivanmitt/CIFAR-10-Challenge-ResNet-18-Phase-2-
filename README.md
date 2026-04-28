@@ -1,7 +1,7 @@
 # CIFAR-10-Challenge-ResNet-18-Phase-2-
 My ResNet-18 architecture that won my class's CIFAR-10 competition.
 
-For Phase 2, we weren allowed to use transfer learning. All the code was initially run on Google Colab using a T-4 GPU.
+For Phase 2, we were allowed to use transfer learning. All the code was initially run on Google Colab using a T-4 GPU.
 My methodology behind Phase 2 was to essentially "fit" the CIFAR-10 dataset to the standard ResNet-18 architecture given the weights were trained on ImageNet's 224x224 resolution.
 
 QOL Functions:
